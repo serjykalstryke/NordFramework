@@ -14,8 +14,8 @@
 #include "cutefish/bluez/manager.h"
 #include "fake_bluez.h"
 
-using namespace cutefish::base;
-using namespace cutefish::bluez;
+using namespace nord::base;
+using namespace nord::bluez;
 using namespace fake;
 using namespace std::chrono_literals;
 

@@ -10,7 +10,7 @@
 
 #include "cutefish/accounts/account_picture.h"
 
-using namespace cutefish::accounts;
+using namespace nord::accounts;
 namespace fs = std::filesystem;
 
 class AccountPictureTest : public ::testing::Test

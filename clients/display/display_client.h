@@ -22,7 +22,7 @@
 #include "base/timer.h"
 #include "cutefish/display/display_types.h"
 
-namespace cutefish::display {
+namespace nord::display {
 
 class DisplayClient
 {
@@ -143,4 +143,4 @@ private:
     std::map<std::string, OperationResult> m_earlyRequestResults;
 };
 
-} // namespace cutefish::display
+} // namespace nord::display

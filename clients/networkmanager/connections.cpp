@@ -7,7 +7,7 @@
 
 #include <cstdio>
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using base::dbus::Variant;
 using namespace variants;
@@ -169,4 +169,4 @@ void ConnectionSettings::refresh()
         this->changed.emit();
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

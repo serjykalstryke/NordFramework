@@ -6,9 +6,9 @@
 #include <chrono>
 #include <tuple>
 
-using namespace cutefish::base::dbus;
+using namespace nord::base::dbus;
 
-namespace cutefish::upower {
+namespace nord::upower {
 
 static constexpr const char* kService = "org.freedesktop.UPower";
 static constexpr const char* kInterface = "org.freedesktop.UPower.Device";
@@ -132,4 +132,4 @@ void Device::merge(const VariantMap& properties)
         m_properties[name] = value;
 }
 
-} // namespace cutefish::upower
+} // namespace nord::upower

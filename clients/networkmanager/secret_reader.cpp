@@ -8,7 +8,7 @@
 
 #include "base/timer.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using namespace std::chrono_literals;
 using base::dbus::Message;
@@ -216,4 +216,4 @@ void SecretReader::closeSession(const std::string& session)
     call(session, sessionInterface, "Close", {}, [](const base::dbus::Reply&) {});
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

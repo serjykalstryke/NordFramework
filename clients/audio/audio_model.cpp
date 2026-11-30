@@ -7,7 +7,7 @@
 
 #include "cutefish/audio/backend.h"
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 AudioModel::AudioModel(AudioObject::Kind kind, std::shared_ptr<Backend> backend)
     : m_backend(std::move(backend))
@@ -47,4 +47,4 @@ void AudioModel::removeObject(const std::shared_ptr<AudioObject>& object)
     rowsChanged.emit();
 }
 
-} // namespace cutefish::audio
+} // namespace nord::audio

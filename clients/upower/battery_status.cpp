@@ -9,9 +9,9 @@
 #include "base/event_loop.h"
 #include "cutefish/upower/device.h"
 
-using namespace cutefish::base::dbus;
+using namespace nord::base::dbus;
 
-namespace cutefish::upower {
+namespace nord::upower {
 
 static constexpr const char* kService = "org.cutefish.Services";
 static constexpr const char* kPath = "/org/cutefish/Services/Battery";
@@ -184,4 +184,4 @@ void BatteryStatus::setOnBattery(bool onBattery)
     onBatteryChanged.emit();
 }
 
-} // namespace cutefish::upower
+} // namespace nord::upower

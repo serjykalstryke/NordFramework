@@ -13,10 +13,10 @@
 #include "cutefish/accounts/accounts_manager.h"
 #include "cutefish/accounts/user_account.h"
 
-using namespace cutefish;
-using namespace cutefish::accounts;
-using namespace cutefish::base;
-using namespace cutefish::base::dbus;
+using namespace nord;
+using namespace nord::accounts;
+using namespace nord::base;
+using namespace nord::base::dbus;
 using namespace std::chrono_literals;
 
 namespace {

@@ -17,13 +17,13 @@
 #include <fstream>
 #include <sstream>
 
-namespace cutefish::networkmanager::vpn {
+namespace nord::networkmanager::vpn {
 
 using base::dbus::Variant;
 using base::dbus::VariantMap;
 using namespace variants;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
 static const std::string servicePrefix = "org.freedesktop.NetworkManager.";
 
@@ -100,7 +100,7 @@ static Plugin readNameFile(const std::filesystem::path& path)
 // Read again only when a directory changed: plugins come and go with packages.
 static const std::vector<Plugin>& plugins()
 {
-    PluginCache& cache = ::cutefish::networkmanager::vpn::cache();
+    PluginCache& cache = ::nord::networkmanager::vpn::cache();
     std::vector<std::filesystem::file_time_type> stamps;
     for (const std::string& directory : cache.directories) {
         std::error_code error;
@@ -805,4 +805,4 @@ std::string wireGuardConfig(const Settings& settings)
     return out;
 }
 
-} // namespace cutefish::networkmanager::vpn
+} // namespace nord::networkmanager::vpn

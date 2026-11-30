@@ -20,10 +20,10 @@
 
 #include "framework_i18n.h"
 
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
-namespace cutefish::display {
+namespace nord::display {
 
 namespace {
 
@@ -662,4 +662,4 @@ MirrorGroups OutputModel::mirrorGroups() const
     return result;
 }
 
-} // namespace cutefish::display
+} // namespace nord::display

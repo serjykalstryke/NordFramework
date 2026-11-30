@@ -9,7 +9,7 @@
 #include "base/dbus.h"
 #include "base/signal.h"
 
-namespace cutefish::appearance {
+namespace nord::appearance {
 
 // The session's look, as org.cutefish.Services.Appearance keeps it: dark
 // mode, accent colour, fonts, icon and cursor themes and the wallpaper. The
@@ -99,4 +99,4 @@ private:
     bool m_available = false;
 };
 
-} // namespace cutefish::appearance
+} // namespace nord::appearance

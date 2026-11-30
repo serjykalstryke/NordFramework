@@ -34,8 +34,8 @@
 
 extern char** environ;
 
-using namespace cutefish::audio;
-using namespace cutefish::base;
+using namespace nord::audio;
+using namespace nord::base;
 using namespace std::chrono_literals;
 
 // Runs the loop until the condition holds or the time is up.

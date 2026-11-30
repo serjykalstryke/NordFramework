@@ -9,7 +9,7 @@
 #include "base/dbus.h"
 #include "cutefish/networkmanager/types.h"
 
-namespace cutefish::networkmanager::wifi {
+namespace nord::networkmanager::wifi {
 
 // SSIDs are bytes: a label is for display only and never goes back to
 // NetworkManager. Bytes that aren't UTF-8 are read in the charsets of the
@@ -42,4 +42,4 @@ std::string strengthIcon(int strength);
 bool pskValid(const std::string& psk);
 std::string generatedPassword();
 
-} // namespace cutefish::networkmanager::wifi
+} // namespace nord::networkmanager::wifi

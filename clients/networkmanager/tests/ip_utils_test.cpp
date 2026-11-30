@@ -7,10 +7,10 @@
 #include "cutefish/networkmanager/ip_utils.h"
 #include "cutefish/networkmanager/variants.h"
 
-using namespace cutefish::networkmanager;
-using cutefish::base::dbus::Variant;
-using cutefish::base::dbus::VariantMap;
-using namespace cutefish::networkmanager::variants;
+using namespace nord::networkmanager;
+using nord::base::dbus::Variant;
+using nord::base::dbus::VariantMap;
+using namespace nord::networkmanager::variants;
 
 static Variant addresses(const std::vector<std::pair<std::string, uint32_t>>& entries)
 {

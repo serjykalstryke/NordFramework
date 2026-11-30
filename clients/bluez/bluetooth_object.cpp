@@ -5,9 +5,9 @@
 
 #include "cutefish/bluez/manager.h"
 
-using namespace cutefish::base;
+using namespace nord::base;
 
-namespace cutefish::bluez {
+namespace nord::bluez {
 
 BluetoothObject::BluetoothObject(std::string path, Manager* manager)
     : m_path(std::move(path))
@@ -290,4 +290,4 @@ void BluetoothObject::setFirmwareRevision(const std::string& firmwareRevision)
     changed.emit();
 }
 
-} // namespace cutefish::bluez
+} // namespace nord::bluez

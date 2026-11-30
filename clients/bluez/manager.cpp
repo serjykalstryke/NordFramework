@@ -17,12 +17,12 @@
 #include "base/event_loop.h"
 #include "framework_i18n.h"
 
-using namespace cutefish::base;
+using namespace nord::base;
 using namespace std::chrono_literals;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
-namespace cutefish::bluez {
+namespace nord::bluez {
 
 static constexpr const char* kService = "org.bluez";
 static constexpr const char* kPropertiesInterface = "org.freedesktop.DBus.Properties";
@@ -1019,4 +1019,4 @@ void Manager::clearError()
     changed.emit();
 }
 
-} // namespace cutefish::bluez
+} // namespace nord::bluez

@@ -8,7 +8,7 @@
 #include "base/dbus.h"
 #include "base/signal.h"
 
-namespace cutefish::display {
+namespace nord::display {
 
 // The night light cutefish-services keeps. Its state is read once, without
 // blocking, and then follows the service's change signals; a setter shows its
@@ -83,4 +83,4 @@ private:
     int m_sunrise = 6 * 60;
 };
 
-} // namespace cutefish::display
+} // namespace nord::display

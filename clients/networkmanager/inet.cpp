@@ -7,7 +7,7 @@
 #include <cctype>
 #include <cstring>
 
-namespace cutefish::networkmanager::inet {
+namespace nord::networkmanager::inet {
 
 std::optional<uint32_t> parseIpv4(const std::string& text)
 {
@@ -93,4 +93,4 @@ bool isLinkLocal(const std::string& text)
     return false;
 }
 
-} // namespace cutefish::networkmanager::inet
+} // namespace nord::networkmanager::inet

@@ -17,8 +17,8 @@
 #include "cutefish/networkmanager/secret_reader.h"
 
 using namespace std::chrono_literals;
-using namespace cutefish::base;
-using cutefish::networkmanager::SecretReader;
+using namespace nord::base;
+using nord::networkmanager::SecretReader;
 
 using Paths = std::vector<dbus::ObjectPath>;
 

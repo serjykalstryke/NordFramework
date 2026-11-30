@@ -19,7 +19,7 @@
 
 #include "base/dbus_types.h"
 
-namespace cutefish::display {
+namespace nord::display {
 
 // OperationFinished's errorCode, in the compositor's DisplayErrorCode order.
 enum class ErrorCode : uint32_t {
@@ -147,9 +147,9 @@ struct Placement
 
 using MirrorGroups = std::vector<std::vector<std::string>>;
 
-} // namespace cutefish::display
+} // namespace nord::display
 
-namespace cutefish::base::dbus {
+namespace nord::base::dbus {
 
 template<typename Tie>
 struct TiedValues;
@@ -185,4 +185,4 @@ template<> struct Type<display::LogicalDisplay> : TiedType<display::LogicalDispl
 template<> struct Type<display::DisplayRequest> : TiedType<display::DisplayRequest> {};
 template<> struct Type<display::Placement> : TiedType<display::Placement> {};
 
-} // namespace cutefish::base::dbus
+} // namespace nord::base::dbus

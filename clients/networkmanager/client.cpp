@@ -13,7 +13,7 @@
 
 #include "base/event_loop.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using namespace std::chrono_literals;
 using base::dbus::Error;
@@ -663,4 +663,4 @@ void Client::pruneRemembered()
     }
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

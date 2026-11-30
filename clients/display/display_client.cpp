@@ -16,11 +16,11 @@
 
 #include "framework_i18n.h"
 
-using namespace cutefish::base;
+using namespace nord::base;
 using namespace std::chrono_literals;
-using cutefish::framework::tr;
+using nord::framework::tr;
 
-namespace cutefish::display {
+namespace nord::display {
 
 static constexpr const char* kPath = "/org/cutefish/DisplayConfig1";
 static constexpr const char* kInterface = "org.cutefish.DisplayConfig1";
@@ -313,4 +313,4 @@ void DisplayClient::failRequests()
         done(false, ErrorCode::Unavailable);
 }
 
-} // namespace cutefish::display
+} // namespace nord::display

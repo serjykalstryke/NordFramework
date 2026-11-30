@@ -7,7 +7,7 @@
 #include <string>
 #include <vector>
 
-namespace cutefish::accounts {
+namespace nord::accounts {
 
 // The pictures every account can pick from, sorted by file name.
 std::vector<std::string> presetPictures(const std::string& directory = "/usr/share/cutefish/avatars");
@@ -19,4 +19,4 @@ std::string randomPresetPicture(const std::string& directory = "/usr/share/cutef
 // small palette by the user name, so every surface shows the same one.
 uint32_t pictureColor(const std::string& userName);
 
-} // namespace cutefish::accounts
+} // namespace nord::accounts

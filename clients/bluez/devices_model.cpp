@@ -8,7 +8,7 @@
 #include "base/locale.h"
 #include "cutefish/bluez/manager.h"
 
-namespace cutefish::bluez {
+namespace nord::bluez {
 
 DevicesModel::DevicesModel(std::shared_ptr<Manager> manager)
 {
@@ -82,4 +82,4 @@ void DevicesModel::rebuild()
         dataChanged.emit();
 }
 
-} // namespace cutefish::bluez
+} // namespace nord::bluez

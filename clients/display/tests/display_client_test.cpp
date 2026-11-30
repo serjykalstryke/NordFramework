@@ -16,8 +16,8 @@
 #include "base/timer.h"
 #include "cutefish/display/display_client.h"
 
-using namespace cutefish::base;
-using namespace cutefish::display;
+using namespace nord::base;
+using namespace nord::display;
 using namespace std::chrono_literals;
 
 static constexpr const char* kService = "org.cutefish.DisplayConfig.ClientTest";

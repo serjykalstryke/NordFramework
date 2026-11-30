@@ -10,10 +10,10 @@
 #include <cctype>
 #include <cstdlib>
 
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
-namespace cutefish::networkmanager::vpn::schema {
+namespace nord::networkmanager::vpn::schema {
 
 namespace {
 
@@ -828,4 +828,4 @@ bool apply(const std::string& kind, const Values& values, const std::map<std::st
     return true;
 }
 
-} // namespace cutefish::networkmanager::vpn::schema
+} // namespace nord::networkmanager::vpn::schema

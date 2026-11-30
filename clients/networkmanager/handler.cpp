@@ -19,14 +19,14 @@
 #include "base/process.h"
 #include "framework_i18n.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using namespace std::chrono_literals;
 using base::dbus::Reply;
 using base::dbus::Variant;
 using base::dbus::VariantMap;
 using namespace variants;
-using cutefish::framework::tr;
+using nord::framework::tr;
 
 // The shell's secret agent, which asks for a new network's password up front.
 static const std::string promptService = "org.cutefish.SecretAgent";
@@ -1112,4 +1112,4 @@ void Handler::update()
     }
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

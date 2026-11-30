@@ -16,13 +16,13 @@
 #include <cstring>
 #include <endian.h>
 
-namespace cutefish::networkmanager::ip {
+namespace nord::networkmanager::ip {
 
 using base::dbus::Variant;
 using base::dbus::VariantMap;
 using namespace variants;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
 static const std::string ipv4Setting = "ipv4";
 static const std::string ipv6Setting = "ipv6";
@@ -406,4 +406,4 @@ std::optional<Settings> settings(const Form& form, const Settings& existing, boo
     return profile;
 }
 
-} // namespace cutefish::networkmanager::ip
+} // namespace nord::networkmanager::ip

@@ -18,7 +18,7 @@
 #include "base/timer.h"
 #include "cutefish/bluez/bluetooth_object.h"
 
-namespace cutefish::bluez {
+namespace nord::bluez {
 
 inline constexpr const char* kAdapterInterface = "org.bluez.Adapter1";
 inline constexpr const char* kDeviceInterface = "org.bluez.Device1";
@@ -167,4 +167,4 @@ private:
     base::Subscription m_notifications;
 };
 
-} // namespace cutefish::bluez
+} // namespace nord::bluez

@@ -6,9 +6,9 @@
 #include <cstdint>
 #include <string>
 
-using namespace cutefish::base;
+using namespace nord::base;
 
-namespace cutefish::display {
+namespace nord::display {
 
 static constexpr const char* kService = "org.cutefish.Services";
 static constexpr const char* kPath = "/org/cutefish/Services/NightLight";
@@ -132,4 +132,4 @@ void NightLight::setPreview(bool preview)
     m_service.send("setPreview", preview);
 }
 
-} // namespace cutefish::display
+} // namespace nord::display

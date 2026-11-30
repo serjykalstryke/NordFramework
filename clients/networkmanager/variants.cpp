@@ -5,7 +5,7 @@
 
 #include <cstdlib>
 
-namespace cutefish::networkmanager::variants {
+namespace nord::networkmanager::variants {
 
 using base::dbus::ObjectPath;
 using base::dbus::Signature;
@@ -186,4 +186,4 @@ bool contains(const VariantMap& map, const std::string& key)
     return map.find(key) != map.end();
 }
 
-} // namespace cutefish::networkmanager::variants
+} // namespace nord::networkmanager::variants

@@ -12,7 +12,7 @@
 #include "cutefish/display/display_client.h"
 #include "cutefish/display/output_model.h"
 
-namespace cutefish::display {
+namespace nord::display {
 
 // The displays as Settings shows them: the compositor's state, edits that
 // apply as soon as they are made, and the confirmation a mode change waits for.
@@ -62,4 +62,4 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::display
+} // namespace nord::display

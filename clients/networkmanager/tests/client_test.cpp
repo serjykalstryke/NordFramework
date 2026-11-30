@@ -25,10 +25,10 @@
 #include "fake_network_manager.h"
 
 using namespace std::chrono_literals;
-using namespace cutefish::networkmanager;
-using namespace cutefish::networkmanager::variants;
-using cutefish::base::EventLoop;
-using cutefish::base::Timer;
+using namespace nord::networkmanager;
+using namespace nord::networkmanager::variants;
+using nord::base::EventLoop;
+using nord::base::Timer;
 using fakenm::FakeNetworkManager;
 
 static EventLoop* loop = nullptr;
@@ -85,8 +85,8 @@ static constexpr uint32_t rsnEap = 0x8 | 0x80 | 0x200;
 // WEP40, WEP104, TKIP, CCMP, WPA, RSN and AP.
 static constexpr uint32_t wifiCapabilities = 0x1 | 0x2 | 0x4 | 0x8 | 0x10 | 0x20 | 0x40;
 
-using Variant = cutefish::base::dbus::Variant;
-using VariantMap = cutefish::base::dbus::VariantMap;
+using Variant = nord::base::dbus::Variant;
+using VariantMap = nord::base::dbus::VariantMap;
 
 static Variant addressData(const std::string& address)
 {
@@ -218,8 +218,8 @@ struct ClientTest : testing::Test
 {
     void SetUp() override
     {
-        server = cutefish::base::dbus::Connection::open(cutefish::base::dbus::Connection::Bus::Session);
-        clientBus = cutefish::base::dbus::Connection::open(cutefish::base::dbus::Connection::Bus::Session);
+        server = nord::base::dbus::Connection::open(nord::base::dbus::Connection::Bus::Session);
+        clientBus = nord::base::dbus::Connection::open(nord::base::dbus::Connection::Bus::Session);
         ASSERT_TRUE(server && clientBus);
         nm = std::make_unique<FakeNetworkManager>(server.get());
         populate(*nm);
@@ -301,8 +301,8 @@ struct ClientTest : testing::Test
         nm->add(path, {{fakenm::connection, {{"Flags", Variant(uint32_t(0))}}}});
     }
 
-    std::unique_ptr<cutefish::base::dbus::Connection> server;
-    std::unique_ptr<cutefish::base::dbus::Connection> clientBus;
+    std::unique_ptr<nord::base::dbus::Connection> server;
+    std::unique_ptr<nord::base::dbus::Connection> clientBus;
     std::unique_ptr<FakeNetworkManager> nm;
 };
 

@@ -10,9 +10,9 @@
 #include "cutefish/networkmanager/variants.h"
 #include "cutefish/networkmanager/vpn_utils.h"
 
-using namespace cutefish::networkmanager;
-using namespace cutefish::networkmanager::variants;
-using cutefish::base::dbus::VariantMap;
+using namespace nord::networkmanager;
+using namespace nord::networkmanager::variants;
+using nord::base::dbus::VariantMap;
 
 static const std::string openvpn = "org.freedesktop.NetworkManager.openvpn";
 

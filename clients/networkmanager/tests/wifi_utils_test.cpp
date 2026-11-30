@@ -5,7 +5,7 @@
 
 #include "cutefish/networkmanager/wifi_utils.h"
 
-using namespace cutefish::networkmanager;
+using namespace nord::networkmanager;
 
 TEST(WifiUtils, SsidLabels)
 {

@@ -17,7 +17,7 @@
 #include "base/timer.h"
 #include "cutefish/networkmanager/types.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 // NetworkManager as one GetManagedObjects and the signals since describe it,
 // shared by everything in the process that shows or changes networks. Nothing
@@ -162,4 +162,4 @@ private:
     base::Timer m_retryTimer;
 };
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

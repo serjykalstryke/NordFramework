@@ -5,9 +5,9 @@
 
 #include <cstdint>
 
-using namespace cutefish::base;
+using namespace nord::base;
 
-namespace cutefish::appearance {
+namespace nord::appearance {
 
 static constexpr const char* kService = "org.cutefish.Services";
 static constexpr const char* kPath = "/org/cutefish/Services/Appearance";
@@ -256,4 +256,4 @@ void Appearance::setBackgroundColor(const std::string& color)
     m_service.send("setBackgroundColor", color);
 }
 
-} // namespace cutefish::appearance
+} // namespace nord::appearance

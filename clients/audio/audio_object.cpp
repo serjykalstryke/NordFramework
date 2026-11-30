@@ -17,7 +17,7 @@
 
 #include "cutefish/audio/backend.h"
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 template<typename T>
 static std::vector<T> arrayValues(const spa_pod* pod, uint32_t type)
@@ -423,4 +423,4 @@ int AudioObject::updateRoute(const spa_pod* param, bool current)
     return current ? device : -1;
 }
 
-} // namespace cutefish::audio
+} // namespace nord::audio

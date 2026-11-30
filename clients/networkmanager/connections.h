@@ -10,7 +10,7 @@
 #include "base/signal.h"
 #include "cutefish/networkmanager/types.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 class Client;
 
@@ -87,4 +87,4 @@ private:
     bool m_availableToOtherUsers = false;
 };
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

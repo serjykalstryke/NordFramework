@@ -9,7 +9,7 @@
 #include "base/signal.h"
 #include "cutefish/bluez/bluetooth_object.h"
 
-namespace cutefish::bluez {
+namespace nord::bluez {
 
 class Manager;
 
@@ -56,4 +56,4 @@ private:
     bool m_namedOnly = false;
 };
 
-} // namespace cutefish::bluez
+} // namespace nord::bluez

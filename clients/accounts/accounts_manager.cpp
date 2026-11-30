@@ -9,10 +9,10 @@
 
 #include "framework_i18n.h"
 
-using namespace cutefish::base;
-using cutefish::framework::tr;
+using namespace nord::base;
+using nord::framework::tr;
 
-namespace cutefish::accounts {
+namespace nord::accounts {
 
 static constexpr const char* kService = "org.freedesktop.Accounts";
 static constexpr const char* kPath = "/org/freedesktop/Accounts";
@@ -207,4 +207,4 @@ void AccountsManager::deleteUser(int64_t uid, bool removeFiles, std::function<vo
     }, kTimeout);
 }
 
-} // namespace cutefish::accounts
+} // namespace nord::accounts

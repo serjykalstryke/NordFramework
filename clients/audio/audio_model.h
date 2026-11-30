@@ -9,7 +9,7 @@
 #include "base/signal.h"
 #include "cutefish/audio/audio_object.h"
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 class Backend;
 
@@ -44,4 +44,4 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::audio
+} // namespace nord::audio

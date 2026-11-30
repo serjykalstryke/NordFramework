@@ -17,7 +17,7 @@
 #include "base/signal.h"
 #include "cutefish/display/display_client.h"
 
-namespace cutefish::display {
+namespace nord::display {
 
 // The displays as the user edits them: one row per physical display, kept
 // across state refreshes by its session id, and the requests that apply the
@@ -130,4 +130,4 @@ private:
     bool m_layoutDirty = false;
 };
 
-} // namespace cutefish::display
+} // namespace nord::display

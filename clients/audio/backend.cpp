@@ -22,11 +22,11 @@
 #include "framework_i18n.h"
 
 using namespace std::chrono_literals;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
-using cutefish::i18n::trNoop;
+using nord::framework::tr;
+using nord::i18n::format;
+using nord::i18n::trNoop;
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 // The "name" of a metadata value such as {"name":"alsa_output.pci"}.
 static std::string jsonName(const char* value)
@@ -719,4 +719,4 @@ void Backend::moveStream(AudioObject* stream, uint32_t target)
                     trNoop("Move audio stream"));
 }
 
-} // namespace cutefish::audio
+} // namespace nord::audio

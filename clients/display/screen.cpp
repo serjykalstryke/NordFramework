@@ -9,9 +9,9 @@
 #include "framework_i18n.h"
 
 using namespace std::chrono_literals;
-using cutefish::framework::tr;
+using nord::framework::tr;
 
-namespace cutefish::display {
+namespace nord::display {
 
 Screen::Screen(std::string serviceName)
     : m_client(std::move(serviceName))
@@ -113,4 +113,4 @@ void Screen::revert()
         m_client.revert(m_client.state().previewToken);
 }
 
-} // namespace cutefish::display
+} // namespace nord::display

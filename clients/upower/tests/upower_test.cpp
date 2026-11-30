@@ -14,10 +14,10 @@
 #include "cutefish/upower/battery_status.h"
 #include "cutefish/upower/device.h"
 
-using namespace cutefish;
-using namespace cutefish::base;
-using namespace cutefish::base::dbus;
-using namespace cutefish::upower;
+using namespace nord;
+using namespace nord::base;
+using namespace nord::base::dbus;
+using namespace nord::upower;
 using namespace std::chrono_literals;
 
 namespace {

@@ -19,13 +19,13 @@
 #include "base/locale.h"
 #include "framework_i18n.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using base::dbus::Variant;
 using base::dbus::VariantMap;
 using namespace variants;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
 static const std::string connectionSetting = "connection";
 static const std::string wirelessSetting = "802-11-wireless";
@@ -568,4 +568,4 @@ std::vector<NetworkItem> listItems(const std::vector<NetworkItem>& items, Connec
     return list;
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

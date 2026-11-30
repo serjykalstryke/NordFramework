@@ -11,7 +11,7 @@
 
 #include "cutefish/audio/backend.h"
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 const pw_stream_events VolumeMonitor::streamEvents = [] {
     pw_stream_events events{};
@@ -140,4 +140,4 @@ void VolumeMonitor::stop()
     updateVolume(0.0);
 }
 
-} // namespace cutefish::audio
+} // namespace nord::audio

@@ -17,11 +17,11 @@
 #include "base/timer.h"
 #include "cutefish/audio/audio_object.h"
 
-namespace cutefish::base {
+namespace nord::base {
 class EventLoop;
 }
 
-namespace cutefish::audio {
+namespace nord::audio {
 
 // The PipeWire daemon's audio cards, nodes and streams, read on the calling
 // thread's event loop, with the default sink and source from its metadata.
@@ -116,4 +116,4 @@ private:
     bool m_failurePending = false;
 };
 
-} // namespace cutefish::audio
+} // namespace nord::audio

@@ -11,9 +11,9 @@
 #include <unistd.h>
 #include <vector>
 
-using namespace cutefish::base;
+using namespace nord::base;
 
-namespace cutefish::accounts {
+namespace nord::accounts {
 
 static constexpr const char* kService = "org.freedesktop.Accounts";
 static constexpr const char* kUserInterface = "org.freedesktop.Accounts.User";
@@ -339,4 +339,4 @@ void UserAccount::setPasswordHint(const std::string& hint)
     call(nullptr, std::move(message));
 }
 
-} // namespace cutefish::accounts
+} // namespace nord::accounts

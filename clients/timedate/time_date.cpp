@@ -6,9 +6,9 @@
 #include <chrono>
 #include <cstdio>
 
-using namespace cutefish::base;
+using namespace nord::base;
 
-namespace cutefish::timedate {
+namespace nord::timedate {
 
 static constexpr const char* kService = "org.freedesktop.timedate1";
 static constexpr const char* kPath = "/org/freedesktop/timedate1";
@@ -96,4 +96,4 @@ void TimeDate::setTimezone(const std::string& timezone, std::function<void(const
     }, timezone, true);
 }
 
-} // namespace cutefish::timedate
+} // namespace nord::timedate

@@ -5,9 +5,9 @@
 
 #include <algorithm>
 
-using namespace cutefish::base::dbus;
+using namespace nord::base::dbus;
 
-namespace cutefish::powerprofiles {
+namespace nord::powerprofiles {
 
 static constexpr const char* kService = "org.freedesktop.UPower.PowerProfiles";
 static constexpr const char* kPath = "/org/freedesktop/UPower/PowerProfiles";
@@ -78,4 +78,4 @@ void PowerProfiles::update(const VariantMap& properties)
     }
 }
 
-} // namespace cutefish::powerprofiles
+} // namespace nord::powerprofiles

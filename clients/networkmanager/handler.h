@@ -19,11 +19,11 @@
 #include "cutefish/networkmanager/vpn_schema.h"
 #include "cutefish/networkmanager/vpn_utils.h"
 
-namespace cutefish::base {
+namespace nord::base {
 class Process;
 }
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 class Client;
 class SecretReader;
@@ -223,4 +223,4 @@ private:
     std::vector<PendingJoin> m_pendingJoins;
 };
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager

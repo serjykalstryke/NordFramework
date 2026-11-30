@@ -13,9 +13,9 @@
 #include "base/locale.h"
 #include "framework_i18n.h"
 
-using cutefish::framework::tr;
+using nord::framework::tr;
 
-namespace cutefish::networkmanager::wifi {
+namespace nord::networkmanager::wifi {
 
 // SSIDs set before UTF-8 took over are in the legacy charset of the router
 // owner's language. The code pages most setup pages wrote in come before
@@ -407,4 +407,4 @@ std::string generatedPassword()
     return password;
 }
 
-} // namespace cutefish::networkmanager::wifi
+} // namespace nord::networkmanager::wifi

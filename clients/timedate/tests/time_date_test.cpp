@@ -11,9 +11,9 @@
 #include "base/event_loop.h"
 #include "cutefish/timedate/time_date.h"
 
-using namespace cutefish;
-using namespace cutefish::base;
-using namespace cutefish::base::dbus;
+using namespace nord;
+using namespace nord::base;
+using namespace nord::base::dbus;
 using namespace std::chrono_literals;
 
 namespace {

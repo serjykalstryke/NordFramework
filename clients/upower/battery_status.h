@@ -11,7 +11,7 @@
 #include "base/dbus.h"
 #include "base/signal.h"
 
-namespace cutefish::upower {
+namespace nord::upower {
 
 class Device;
 
@@ -88,4 +88,4 @@ private:
     std::vector<std::string> m_batteries;
 };
 
-} // namespace cutefish::upower
+} // namespace nord::upower

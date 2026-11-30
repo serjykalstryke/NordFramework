@@ -11,7 +11,7 @@
 
 #include "base/event_loop.h"
 
-namespace cutefish::networkmanager {
+namespace nord::networkmanager {
 
 using namespace variants;
 
@@ -136,4 +136,4 @@ void HotspotConfiguration::load()
                    });
 }
 
-} // namespace cutefish::networkmanager
+} // namespace nord::networkmanager
