@@ -10,7 +10,7 @@
 #include "cutefish/files/task.h"
 #include "path_utils_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 void DirectoryModel::setDirLister(DirectoryLister* lister)
 {
@@ -214,4 +214,4 @@ void DirectoryModel::synchronize()
     releaseInBackground(std::move(positions));
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

@@ -9,9 +9,9 @@
 #include "cutefish/files/error.h"
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
-using namespace cutefish::base;
+using namespace nord::base;
 
 FileSystemUrl::FileSystemUrl(Url url)
     : m_url(std::move(url))
@@ -51,4 +51,4 @@ std::string FileSystemUrl::localPath() const
     return trash.path + "/files" + (inside.empty() ? std::string() : '/' + inside);
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

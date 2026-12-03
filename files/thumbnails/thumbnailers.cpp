@@ -27,9 +27,9 @@
 
 extern char** environ;
 
-namespace cutefish::files::internal {
+namespace nord::files::internal {
 
-using namespace cutefish::base;
+using namespace nord::base;
 
 // Decoders of untrusted media can hang; a stuck one must not hold a pool thread for good.
 static constexpr int timeoutMs = 10000;
@@ -378,4 +378,4 @@ ui::Bitmap Thumbnailers::generate(const std::string& path, const std::string& mi
     return image;
 }
 
-} // namespace cutefish::files::internal
+} // namespace nord::files::internal

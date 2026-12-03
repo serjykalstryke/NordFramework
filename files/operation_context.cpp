@@ -5,7 +5,7 @@
 
 #include <cerrno>
 
-namespace cutefish::files {
+namespace nord::files {
 
 void OperationContext::checkpoint(const std::string& path) const
 {
@@ -24,4 +24,4 @@ void OperationContext::advance(uint64_t amount)
         progress(bytes, files);
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

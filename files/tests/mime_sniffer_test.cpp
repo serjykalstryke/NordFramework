@@ -10,9 +10,9 @@
 #include "cutefish/files/mime_sniffer_p.h"
 #include "testing.h"
 
-using namespace cutefish;
-using namespace cutefish::files;
-using namespace cutefish::files::testing;
+using namespace nord;
+using namespace nord::files;
+using namespace nord::files::testing;
 
 static const char* const UserPackage =
     "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"

@@ -10,7 +10,7 @@
 
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 using namespace std::chrono_literals;
 
@@ -108,4 +108,4 @@ void TrashMonitor::refresh()
         });
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

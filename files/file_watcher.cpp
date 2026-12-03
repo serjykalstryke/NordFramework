@@ -13,11 +13,11 @@
 #include "framework_i18n.h"
 #include "path_utils_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
-using namespace cutefish::base;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using namespace nord::base;
+using nord::framework::tr;
+using nord::i18n::format;
 
 FileWatcher::FileWatcher(EventLoop* loop)
     : m_loop(loop ? loop : EventLoop::current())
@@ -126,4 +126,4 @@ bool FileWatcher::watch(const std::vector<std::string>& paths, const Entries& en
     return m_valid;
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

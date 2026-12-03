@@ -18,9 +18,9 @@
 #include "path_utils_p.h"
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
-using namespace cutefish::base;
+using namespace nord::base;
 
 static const std::string s_empty;
 static const Url s_emptyUrl;
@@ -426,4 +426,4 @@ bool canMoveStandardFolderTo(const Url& source, const Url& destination)
         && internal::cleanPath(destination.toLocalFile()) == cleanedHome;
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

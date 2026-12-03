@@ -11,7 +11,7 @@
 
 #include "cutefish/files/url.h"
 
-namespace cutefish::files::internal {
+namespace nord::files::internal {
 
 // A trash directory, holding files/ and info/. Its items are trash:/<id>/<name>.
 struct TrashDirectory
@@ -72,4 +72,4 @@ void setMountTable(const std::string& path);
 void setHomeTrashRoot(const std::string& path);
 std::string homeTrashRoot();
 
-} // namespace cutefish::files::internal
+} // namespace nord::files::internal
