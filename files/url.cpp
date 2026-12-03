@@ -8,9 +8,9 @@
 #include "base/strings.h"
 #include "base/url.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
-using namespace cutefish::base;
+using namespace nord::base;
 
 // RFC 3986's path characters and the brackets, written without percent-encoding.
 static constexpr std::string_view kPathKeep = "!$&'()*+,;=:@/[]";
@@ -208,4 +208,4 @@ size_t UrlHash::operator()(const Url& url) const
     return seed;
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

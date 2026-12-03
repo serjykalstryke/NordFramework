@@ -11,13 +11,13 @@
 #include "framework_i18n.h"
 #include "path_utils_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
-using namespace cutefish::base;
-using namespace cutefish::base::dbus;
+using namespace nord::base;
+using namespace nord::base::dbus;
 using namespace std::chrono_literals;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using nord::framework::tr;
+using nord::i18n::format;
 
 static const std::string service = "org.freedesktop.UDisks2";
 static const std::string root = "/org/freedesktop/UDisks2";
@@ -361,9 +361,13 @@ void VolumeManager::perform(const std::string& id, const std::string& operation,
 
         if (reply.isError()) {
             m_pending.erase(id);
-            // libblockdev reports cryptsetup's EPERM for a passphrase that opens no key slot.
+            // libblockdev's wording for a passphrase that opens no key slot,
+            // old (cryptsetup's EPERM) and new.
+            const std::string& message = reply.error().message;
             const bool rejected = step.method == "Unlock"
-                    && reply.error().message.find("Operation not permitted") != std::string::npos;
+                    && (message.find("Incorrect passphrase") != std::string::npos
+                        || message.find("Operation not permitted") != std::string::npos
+                        || message.find("No key available") != std::string::npos);
             if (rejected)
                 passphraseRejected.emit(id);
             else
@@ -392,4 +396,4 @@ void VolumeManager::perform(const std::string& id, const std::string& operation,
         m_calls[callId] = proxy.callAsync(step.method, std::move(done), VariantMap());
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

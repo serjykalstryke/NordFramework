@@ -21,9 +21,9 @@
 #include "path_utils_p.h"
 #include "posix_p.h"
 
-namespace cutefish::files::internal {
+namespace nord::files::internal {
 
-using namespace cutefish::base;
+using namespace nord::base;
 
 static std::mutex s_overridesMutex;
 static std::string s_mountTable = "/proc/self/mountinfo";
@@ -491,4 +491,4 @@ bool readTrashInfo(const TrashDirectory& trash, const std::string& name, TrashIn
     return true;
 }
 
-} // namespace cutefish::files::internal
+} // namespace nord::files::internal

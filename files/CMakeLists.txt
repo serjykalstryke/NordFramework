@@ -12,7 +12,7 @@ endif()
 set(CMAKE_AUTOMOC OFF)
 set(CMAKE_AUTORCC OFF)
 
-find_package(CutefishToolkit REQUIRED)
+find_package(NordToolkit REQUIRED)
 find_package(PkgConfig REQUIRED)
 find_package(Threads REQUIRED)
 # Unicode case folding for name search and MIME glob matching, as the toolkit
@@ -72,7 +72,7 @@ cutefish_framework_add_library(cutefish-files
         url.cpp
         volume_manager.cpp
     HEADERS ${FILES_PUBLIC_HEADERS}
-    PUBLIC_LIBRARIES Cutefish::ToolkitBase Threads::Threads
+    PUBLIC_LIBRARIES Nord::ToolkitBase Threads::Threads
     PRIVATE_LIBRARIES PkgConfig::FilesIcu
 )
 target_compile_definitions(cutefish-files PRIVATE _FILE_OFFSET_BITS=64)
@@ -88,7 +88,7 @@ cutefish_framework_add_library(cutefish-files-thumbnails
         thumbnails/thumbnailers.cpp
         thumbnails/thumbnailers_p.h
     HEADERS thumbnails/thumbnail_cache.h
-    PUBLIC_LIBRARIES Cutefish::Files Cutefish::Toolkit
+    PUBLIC_LIBRARIES Cutefish::Files Nord::Toolkit
     PRIVATE_LIBRARIES PkgConfig::FilesPng
 )
 

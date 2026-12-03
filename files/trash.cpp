@@ -16,10 +16,10 @@
 #include "posix_p.h"
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 using namespace internal;
-using cutefish::framework::tr;
+using nord::framework::tr;
 
 static void ensureHomeTrash()
 {
@@ -431,4 +431,4 @@ void LocalFileSystem::emptyTrash(OperationContext& ctx)
         throw *failure;
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

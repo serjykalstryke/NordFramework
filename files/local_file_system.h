@@ -10,7 +10,7 @@
 #include "cutefish/files/file_system_url.h"
 #include "cutefish/files/operation_context.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 // The operations themselves, blocking, on the calling thread. Each throws a
 // Failure; copies and moves stage their output under a hidden name and leave
@@ -42,4 +42,4 @@ public:
     static void emptyTrash(OperationContext& context);
 };
 
-} // namespace cutefish::files
+} // namespace nord::files

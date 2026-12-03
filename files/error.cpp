@@ -5,7 +5,7 @@
 
 #include <cstring>
 
-namespace cutefish::files {
+namespace nord::files {
 
 Failure::Failure(int code, const std::string& path)
     : std::runtime_error(std::strerror(code))
@@ -19,4 +19,4 @@ Failure::Failure(int code, const std::string& path, const std::string& message)
 {
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

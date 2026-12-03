@@ -18,7 +18,7 @@
 #include "posix_p.h"
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 using namespace internal;
 
@@ -313,4 +313,4 @@ uint64_t FileEnumerator::size(const std::string& path, OperationContext& ctx)
     return sizeAt(parent.fd.value, parent.name, path, ctx);
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

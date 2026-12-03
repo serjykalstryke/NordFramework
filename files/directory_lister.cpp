@@ -17,12 +17,12 @@
 #include "path_utils_p.h"
 #include "trash_directory_p.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 using namespace std::chrono_literals;
-using namespace cutefish::base;
-using cutefish::framework::tr;
-using cutefish::i18n::format;
+using namespace nord::base;
+using nord::framework::tr;
+using nord::i18n::format;
 
 namespace {
 
@@ -455,4 +455,4 @@ void DirectoryLister::refresh()
     started.emit();
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

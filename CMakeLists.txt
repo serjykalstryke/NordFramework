@@ -15,6 +15,7 @@ include(CTest)
 include(CutefishFrameworkHelpers)
 
 add_subdirectory(clients)
-# Legacy file-management library excluded from Nord client port.
+add_subdirectory(files)
+add_subdirectory(pdf)
 
-nord_add_translations(cutefish-framework SOURCES clients common)
+nord_add_translations(cutefish-framework SOURCES clients common files)

@@ -18,7 +18,7 @@
 #include "base/timer.h"
 #include "cutefish/files/error.h"
 
-namespace cutefish::files::testing {
+namespace nord::files::testing {
 
 using namespace std::chrono_literals;
 
@@ -179,4 +179,4 @@ bool waitFor(base::EventLoop& loop, Condition condition, std::chrono::millisecon
     return true;
 }
 
-} // namespace cutefish::files::testing
+} // namespace nord::files::testing

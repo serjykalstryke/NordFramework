@@ -7,7 +7,7 @@
 
 #include "cutefish/files/error.h"
 
-namespace cutefish::files {
+namespace nord::files {
 
 FilePath::FilePath(std::string bytes)
     : m_bytes(std::move(bytes))
@@ -35,4 +35,4 @@ FilePath FilePath::child(const std::string& name) const
     return FilePath(m_bytes + (m_bytes.back() == '/' ? "" : "/") + name);
 }
 
-} // namespace cutefish::files
+} // namespace nord::files

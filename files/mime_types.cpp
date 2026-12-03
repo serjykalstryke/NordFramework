@@ -15,9 +15,9 @@
 #include "base/mime_database.h"
 #include "mime_sniffer_p.h"
 
-namespace cutefish::files::mime {
+namespace nord::files::mime {
 
-using namespace cutefish::base;
+using namespace nord::base;
 using internal::MimeSniffer;
 
 std::string typeForFile(const std::string& path)
@@ -206,4 +206,4 @@ std::string iconName(const std::string& type)
     return base::mime::iconName(type);
 }
 
-} // namespace cutefish::files::mime
+} // namespace nord::files::mime

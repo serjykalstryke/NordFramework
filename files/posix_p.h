@@ -15,7 +15,7 @@
 #include "cutefish/files/operation_context.h"
 #include "path_utils_p.h"
 
-namespace cutefish::files::internal {
+namespace nord::files::internal {
 
 struct Fd
 {
@@ -111,4 +111,4 @@ void children(int fd, const std::string& path, Visitor visitor)
 void eraseAt(int parent, const std::string& name, const std::string& path, OperationContext& ctx,
              bool cleanup = false);
 
-} // namespace cutefish::files::internal
+} // namespace nord::files::internal
