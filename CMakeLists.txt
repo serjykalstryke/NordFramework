@@ -16,6 +16,11 @@ include(CutefishFrameworkHelpers)
 
 add_subdirectory(clients)
 add_subdirectory(files)
-add_subdirectory(pdf)
+option(NORD_FRAMEWORK_ENABLE_PDF
+    "Build the native PDF framework" ON)
+
+if(NORD_FRAMEWORK_ENABLE_PDF)
+    add_subdirectory(pdf)
+endif()
 
 nord_add_translations(cutefish-framework SOURCES clients common files)
